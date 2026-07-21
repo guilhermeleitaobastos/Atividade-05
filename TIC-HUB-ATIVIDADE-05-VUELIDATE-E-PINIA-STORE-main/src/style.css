@@ -1,0 +1,4 @@
+@import 'tailwindcss';
+
+/* Ensina o Tailwind v4 a usar a classe .dark para o controle manual */
+@custom-variant dark (&:where(.dark, .dark *));
